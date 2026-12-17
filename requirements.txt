@@ -1,0 +1,8 @@
+streamlit>=1.36
+pandas
+plotly
+python-dotenv
+fpdf
+langgraph
+langchain
+pydantic
